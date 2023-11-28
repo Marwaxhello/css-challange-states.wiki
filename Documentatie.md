@@ -1,0 +1,1 @@
+Tijdens deze les heb ik aantekinningen gemaakt maar het ging te snel ik wou alles ergens bewaren en net als ik altijd doe heb ik alles gedocumenteert in mijn Notion.
