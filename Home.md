@@ -1,7 +1,9 @@
-Welcome to the css-challange-states wiki!
+# CSS challanges met Sanne
 
-Op Dinsdag 28 november heb ik de `css-challange-states` vn Sanne gevolgd
+Dinsdag 28 november `css-challange-states`
 
 * ging over?
 * samenvatting
 * link naar codepen met challanges
+
+Dinsdag 12 december `css-challange-animation`
