@@ -49,6 +49,16 @@ li[aria-label="pirouette"]:hover div {
 }
 ```
 
+Wat heb ik geleerd?
+
+* animation-name:
+* animation-duration:
+* animation-fill-mode:
+* animation-timing-function:
+* animation-direction:
+* animation-iteration-count:
+
+
 Inspo na de les:
 
 na deze les was ik geinspoireerd om CSS beter te gaan leren omdat ik het zo interesant vond. Hier ging ik op instagram kijken en ik heb twee accound gevolged.
