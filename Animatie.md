@@ -61,6 +61,11 @@ Wat heb ik geleerd?
 
 ### Inspo na de les:
 
+Ik heb zelf onderzoek gedaan naar verschillende animaties voor emojis en deze toegepast.
+
+* https://codepen.io/GeorgePark/pen/aazBGj
+* https://speckyboy.com/emoji-code-snippets/
+
 na deze les was ik geinspoireerd om CSS beter te gaan leren omdat ik het zo interesant vond. Hier ging ik op instagram kijken en ik heb twee accound gevolged.
 
 * [Happy.frontend](https://www.instagram.com/reel/C2KPHMuPChg/?igsh=YXQ0aDNkbzc0bnBy)
