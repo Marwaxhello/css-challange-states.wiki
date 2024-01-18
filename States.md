@@ -10,3 +10,70 @@ Mijn uitdaging:
 
 <img width="290" alt="Screenshot 2024-01-18 at 10 02 08" src="https://github.com/Marwaxhello/css-challange-states/assets/112861555/8d7f02da-e231-471c-a485-5f193506de72">
 
+[aria-label="omdat-het-kan"] label {
+	position:relative;
+	display:flex;
+	align-items:center;
+	border-radius:.5em;
+}
+
+/* de radio buttons */
+[aria-label="omdat-het-kan"] input {
+	position:absolute;
+	z-index:1;
+	left:.5em;
+	cursor:pointer;
+}
+
+/* de radio buttons */
+[aria-label="omdat-het-kan"] input[value="groen"] {
+	accent-color:var(--groen);
+}
+
+[aria-label="omdat-het-kan"] input[value="paars"] {
+	accent-color:var(--paars);
+}
+
+[aria-label="omdat-het-kan"] input[value="oranje"] {
+	accent-color:var(--oranje);
+}
+
+/* de spans */
+[aria-label="omdat-het-kan"] span {
+	display:block;
+	padding:.5em 1em .5em 2em;
+	border-radius:.5em;
+	cursor:pointer;
+	
+	/* JOUW CODE HIER */
+	background-size:200% 100%;
+	background-position:right;
+	transition:1s;
+	transform-origin:1em center;
+}
+
+[aria-label="omdat-het-kan"] input[value="groen"] + span {
+	/* JOUW CODE HIER */
+	border:solid .1em var(--groen);
+	background-image:linear-gradient(90deg, var(--groen) 50%, transparent 0);
+}
+
+[aria-label="omdat-het-kan"] input[value="paars"] + span {
+	/* JOUW CODE HIER */
+	border:solid .1em var(--paars);
+	background-image:linear-gradient(90deg, var(--paars) 50%, transparent 0);
+}
+
+[aria-label="omdat-het-kan"] input[value="oranje"] + span {
+	/* JOUW CODE HIER */
+	border:solid .1em var(--oranje);
+	background-image:linear-gradient(90deg, var(--oranje) 50%, transparent 0);
+}
+
+/* checked --> de spans */
+[aria-label="omdat-het-kan"] input:checked + span {
+	/* JOUW CODE HIER */
+	background-position:left;
+	color:var(--wit);
+	transform:perspective(7em) rotateY(1turn);
+}
