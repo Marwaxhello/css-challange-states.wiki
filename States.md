@@ -10,6 +10,9 @@ Mijn uitdaging:
 
 <img width="290" alt="Screenshot 2024-01-18 at 10 02 08" src="https://github.com/Marwaxhello/css-challange-states/assets/112861555/8d7f02da-e231-471c-a485-5f193506de72">
 
+Ik moest drie knoppen maken, elke voorzien van een unieke kleur. Daarna heb ik een effect toegevoegd waarbij de gekozen knop wordt gevuld en de anderen niet, wanneer erop wordt geklikt.
+
+```css
 [aria-label="omdat-het-kan"] label {
 	position:relative;
 	display:flex;
@@ -77,3 +80,4 @@ Mijn uitdaging:
 	color:var(--wit);
 	transform:perspective(7em) rotateY(1turn);
 }
+```
