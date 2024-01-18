@@ -59,7 +59,7 @@ Wat heb ik geleerd?
 * animation-iteration-count:
 
 
-Inspo na de les:
+### Inspo na de les:
 
 na deze les was ik geinspoireerd om CSS beter te gaan leren omdat ik het zo interesant vond. Hier ging ik op instagram kijken en ik heb twee accound gevolged.
 
