@@ -51,5 +51,12 @@ li[aria-label="pirouette"]:hover div {
 
 Inspo na de les:
 
+na deze les was ik geinspoireerd om CSS beter te gaan leren omdat ik het zo interesant vond. Hier ging ik op instagram kijken en ik heb twee accound gevolged.
+
 * [Happy.frontend](https://www.instagram.com/reel/C2KPHMuPChg/?igsh=YXQ0aDNkbzc0bnBy)
 * [Code_dev_](https://www.instagram.com/reel/C1_zjKHLV0Y/?igsh=M3JiZTlwZGJsbWw0)
+
+Ik ben een creatief en leergierig persoon. In het begin volgde ik niet veel op sociale media, maar op Pinterest en Dribbble vind ik altijd inspiratie, vooral op het gebied van frontend-ontwikkeling, aangezien dat een van mijn interesses is. Ik besteed aanzienlijke tijd aan het verkennen van ideeën en ontwerpen op deze platforms.
+
+* https://dribbble.com/following
+* https://nl.pinterest.com/
