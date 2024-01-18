@@ -81,3 +81,10 @@ Ik moest drie knoppen maken, elke voorzien van een unieke kleur. Daarna heb ik e
 	transform:perspective(7em) rotateY(1turn);
 }
 ```
+
+Wat heb ik geleerd?
+
+* transform:perspective(7em) rotateY(1turn);
+* input[value="oranje"
+* accent-color:
+* input:not(:placeholder-shown) + span {
