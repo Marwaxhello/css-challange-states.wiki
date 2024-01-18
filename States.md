@@ -88,3 +88,9 @@ Wat heb ik geleerd?
 * input[value="oranje"
 * accent-color:
 * input:not(:placeholder-shown) + span {
+
+Meer voorbeelden van states en CSS tricks:
+
+* https://getcssscan.com/css-buttons-examples
+* https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent/buttons
+* https://netspecialist.nl/html-en-css/494-css-animaties.html
